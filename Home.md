@@ -2,6 +2,7 @@
 ![](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/e3bifolio/v1/E3_127v_128r.tif&RGN=0.3016,0.2325,0.2265,0.1768&wID=5000&CVT=JPEG)
 
  # Look familiar?
+ # Book 10, lines 147-170
 
 ---
 ![](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/e3bifolio/v1/E3_127v_128r.tif&RGN=0.2003,0.1817,0.3274,0.03035&wID=5000&CVT=JPEG)
@@ -22,7 +23,7 @@ The old man, having been praised, takes back his "why are you sleeping all night
 
 ---
 
-# We found two ways that our scholia tended to explain the behavior of our characters
+# The two ways that our scholia tended to explain the characters' behaviour
 
 * External: a character would do this because that is characteristic of what a good man/warrior/general/king would do
 * Internal: A character would do this because that's what anyone does in their situation
