@@ -50,14 +50,17 @@ The old man, having been praised, takes back his "why are you sleeping all night
 
 ## Conclusions
 
-???
-
+* Main scholiasts were concerned with explaining characters' actions
+*Two methods observed to do so
+*Does this help scholiasts justify "Homer's" writing?
 
 ---
 
 ## Next steps
 
+*Do other pages' scholia also focus on the characters?
+*Can they also fall into these two categories?
+*What's happening in other manuscripts?
 
-??
 
 ---
