@@ -1,4 +1,9 @@
 ---
+![](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/e3bifolio/v1/E3_127v_128r.tif&RGN=0.3016,0.2325,0.2265,0.1768&wID=5000&CVT=JPEG)
+
+ # Look familiar?
+
+---
 ![](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/e3bifolio/v1/E3_127v_128r.tif&RGN=0.2003,0.1817,0.3274,0.03035&wID=5000&CVT=JPEG)
 > ἐκτὸς ἀπὸ κλισίης σὺν τεύχεσιν
 
@@ -14,3 +19,10 @@ Not having been armed--for that is characteristic of a coward. But as in having 
 **θ** ὁ γέρων ἐπαινεθεὶς ἰᾶται τὸ τί πάννυχιον ὕπνον ἀωτεῖς- φρονίμως δὲ οὐ συνεχώρησε τοῦτο ὅτι φιλοπονώτερος ἐστι τῶν ἄλλων- φορτικὸν γὰρ ἦν- διὰ τὸ τὸν καιρὸν ἐπικίνδυνον εἶναι- καὶ τῆς παρὰ  δύναμιν φιλοπονίας δεόμενον
 
 The old man, having been praised, takes back his "why are you sleeping all night?". Sensibly, he does not rise to this [insult] that he is more hard-working than others--because it is rude-- and because the moment is dangerous and in greatest need of the hard-working.
+
+---
+
+# We found two ways that our scholia tended to explain the behavior of our characters
+
+* External: a character would do this because that is characteristic of what a good man/warrior/general/king would do
+* Internal: A character would do this because that's what anyone does in their situation
