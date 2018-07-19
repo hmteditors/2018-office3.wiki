@@ -15,7 +15,7 @@
 
 > ἐκτὸς ἀπὸ κλισίης σὺν τεύχεσιν
 
-**β** οὐχ‘ ὡπλισμένος· **δειλου** γὰρ. ἀλλ' οἷον πλησίον ἔχων τὰ τεύχη· **στρατηγικὸν** δὲ καὶ τὸ αἰθριοκοιτεῖν
+**β** οὐχ‘ ὡπλισμένος· **δειλοῦ** γὰρ. ἀλλ' οἷον πλησίον ἔχων τὰ τεύχη· **στρατηγικὸν** δὲ καὶ τὸ αἰθριοκοιτεῖν
 
 Not having been armed--for that is characteristic of a coward. But as in having his weapons near, and as sleeping outside is fit for a leader.
 
