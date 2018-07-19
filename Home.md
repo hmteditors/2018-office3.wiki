@@ -1,8 +1,9 @@
 ---
 ![](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/e3bifolio/v1/E3_127v_128r.tif&RGN=0.3016,0.2325,0.2265,0.1045&wID=5000&CVT=JPEG)
 
- ## Book 10, lines 147-170
- ## (Look familiar?)
+ ## _Iliad_ Book 10, lines 147-170
+ ## Nestor and Odysseus wake up Diomedes
+ ### (Look familiar?)
 
 ---
 ![](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/e3bifolio/v1/E3_127v_128r.tif&RGN=0.2003,0.1817,0.3274,0.03035&wID=5000&CVT=JPEG)
