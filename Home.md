@@ -21,7 +21,8 @@ Not having been armed--for that is characteristic of a coward. But as in having 
 
 ---
 
-![](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/e3bifolio/v1/E3_127v_128r.tif&RGN=0.1922,0.7415,0.3346,0.05252&wID=5000&CVT=JPEG)
+
+[![](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/e3bifolio/v1/E3_127v_128r.tif&RGN=0.1922,0.7415,0.3346,0.05252&wID=5000&CVT=JPEG)](http://www.homermultitext.org/ict2/?urn=urn:cite2:hmt:e3bifolio.v1:E3_127v_128r@0.1922,0.7415,0.3346,0.05252)
 
 > ταῦτά γε πάντα φίλος κατὰ μοῖραν ἔειπες
 
