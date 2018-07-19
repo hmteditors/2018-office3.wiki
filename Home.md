@@ -1,4 +1,5 @@
-# Explaining behavior...?
+# "What's my Motivation?"
+# Two methods of explaining character actions
 
 ---
 
