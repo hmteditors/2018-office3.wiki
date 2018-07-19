@@ -1,5 +1,5 @@
 # "What's my Motivation?"
-###  Two methods of explaining character action
+###  Two methods of explaining character actions
 ---
 
 [![](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/e3bifolio/v1/E3_127v_128r.tif&RGN=0.3016,0.2325,0.2265,0.1045&wID=5000&CVT=JPEG)](http://www.homermultitext.org/ict2/?urn=urn:cite2:hmt:e3bifolio.v1:E3_127v_128r@0.3016,0.2325,0.2265,0.1045)
@@ -39,7 +39,7 @@ The old man, having been praised, takes back his "why are you sleeping all night
 ## Two kinds of explanation
 
 
-* **External**: a character would do this because that is characteristic of what a good man/warrior/leader would do
+* **External**: A character would do this because that is characteristic of what a good man/warrior/leader would do
 * **Internal**: Following the internal logic of the character shows why they would do this
 
 
