@@ -1,5 +1,5 @@
-# "What's my Motivation?":
-# Two methods of explaining character actions
+# "What's my Motivation?"
+###  Two methods of explaining character actions
 
 ---
 
