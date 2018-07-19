@@ -11,4 +11,6 @@ Not having been armed--for that is characteristic of a coward. But as in having 
 
 > ταῦτά γε πάντα φίλος κατὰ μοῖραν ἔειπες
 
-ὁ γέρων ἐπαινεθεὶς ἰᾶται τὸ τί πάννυχιον ὕπνον ἀωτεῖς- φρονίμως δὲ οὐ συνεχώρησε τοῦτο ὅτι φιλοπονώτερος ἐστι τῶν ἄλλων- φορτικὸν γὰρ ἦν- διὰ τὸ τὸν καιρὸν ἐπικίνδυνον εἶναι- καὶ τῆς παρὰ  δύναμιν φιλοπονίας δεόμενον
+**θ** ὁ γέρων ἐπαινεθεὶς ἰᾶται τὸ τί πάννυχιον ὕπνον ἀωτεῖς- φρονίμως δὲ οὐ συνεχώρησε τοῦτο ὅτι φιλοπονώτερος ἐστι τῶν ἄλλων- φορτικὸν γὰρ ἦν- διὰ τὸ τὸν καιρὸν ἐπικίνδυνον εἶναι- καὶ τῆς παρὰ  δύναμιν φιλοπονίας δεόμενον
+
+The old man, having been praised, takes back his "why are you sleeping all night?". Sensibly, he does not rise to this [insult] that he is more hard-working than others--because it is rude-- and because the moment is dangerous and in greatest need of the hard-working.
