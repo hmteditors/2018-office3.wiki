@@ -39,7 +39,7 @@ The old man, having been praised, takes back his "why are you sleeping all night
 ## Two kinds of explanation
 
 
-* **External**: a character would do this because that is characteristic of what a good man/warrior/general/leader would do
+* **External**: a character would do this because that is characteristic of what a good man/warrior/leader would do
 * **Internal**: A character would do this because that's what anyone does in their situation
 
 
