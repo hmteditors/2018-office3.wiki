@@ -1,10 +1,14 @@
 ---
-![](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/e3bifolio/v1/E3_127v_128r.tif&RGN=0.1922,0.7415,0.3346,0.05252&wID=5000&CVT=JPEG)
-
+![](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/e3bifolio/v1/E3_127v_128r.tif&RGN=0.2003,0.1817,0.3274,0.03035&wID=5000&CVT=JPEG)
 > ἐκτὸς ἀπὸ κλισίης σὺν τεύχεσιν
 
 **β** οὐχ‘ ὡπλισμένος·  δειλου γὰρ. ἀλλ' οἷον πλησίον ἔχων τὰ τεύχη· στρατηγικὸν δὲ καὶ τὸ αἰθριοκοιτεῖν
 
-Not having been armed--for that is characteristic of a coward. But as in having his weapons near, and for sleeping outside is fit for a leader.
+Not having been armed--for that is characteristic of a coward. But as in having his weapons near, and as sleeping outside is fit for a leader.
 
 ---
+![](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/e3bifolio/v1/E3_127v_128r.tif&RGN=0.1922,0.7415,0.3346,0.05252&wID=5000&CVT=JPEG)
+
+> ταῦτά γε πάντα φίλος κατὰ μοῖραν ἔειπες
+
+ὁ γέρων ἐπαινεθεὶς ἰᾶται τὸ τί πάννυχιον ὕπνον ἀωτεῖς- φρονίμως δὲ οὐ συνεχώρησε τοῦτο ὅτι φιλοπονώτερος ἐστι τῶν ἄλλων- φορτικὸν γὰρ ἦν- διὰ τὸ τὸν καιρὸν ἐπικίνδυνον εἶναι- καὶ τῆς παρὰ  δύναμιν φιλοπονίας δεόμενον
